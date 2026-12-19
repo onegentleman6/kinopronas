@@ -1,13 +1,17 @@
 <!doctype html>
 <html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Пісня-мультик у подарунок — Кіно про нас</title>
+<title>Пісня-мультик на замовлення у подарунок — Кіно про нас</title>
 <!-- ГОЛОВНА: зібрано з go.html скриптом tools/build-index.ps1 — не редагувати вручну. Сторінка для реклами (12.10): go.html?p=bday|love|wed|mil&s=<мітка>. Анкета — тут же (без Telegram і без входу в Google) → скрипт Google (doPost) → бот (gform.js). -->
-<meta name="description" content="Героїв малюємо з ваших фото — це ваші справжні рідні, а пісню пишемо саме про них. 799 грн, готово за добу.">
+<meta name="description" content="Пісня на замовлення про вашу людину і мультфільм, де герої намальовані з ваших фото — це ваші справжні рідні. Пісня від 180 грн, з мультфільмом 799 грн, готово за добу.">
+<link rel="canonical" href="https://onegentleman6.github.io/kinopronas/">
+<link rel="preload" as="image" href="v/all.jpg" fetchpriority="high">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://onegentleman6.github.io/kinopronas/#org","name":"Кіно про нас","url":"https://onegentleman6.github.io/kinopronas/","logo":"https://onegentleman6.github.io/kinopronas/icon-512.png","sameAs":["https://www.instagram.com/kino.pro.nas/","https://www.facebook.com/profile.php?id=1267443576463198","https://t.me/Kinopronas_bot","https://t.me/kinopronas_vidguky"]},{"@type":"WebSite","@id":"https://onegentleman6.github.io/kinopronas/#site","name":"Кіно про нас","url":"https://onegentleman6.github.io/kinopronas/","inLanguage":"uk","publisher":{"@id":"https://onegentleman6.github.io/kinopronas/#org"}},{"@type":"Service","name":"Пісня-мультик на замовлення","description":"Пісня на замовлення про вашу людину і мультфільм, де герої намальовані з ваших фото — це ваші справжні рідні. Пісня від 180 грн, з мультфільмом 799 грн, готово за добу.","url":"https://onegentleman6.github.io/kinopronas/","areaServed":"UA","provider":{"@id":"https://onegentleman6.github.io/kinopronas/#org"},"offers":[{"@type":"Offer","name":"Пісня-мультик","price":"799","priceCurrency":"UAH","url":"https://onegentleman6.github.io/kinopronas/"},{"@type":"Offer","name":"Пісня","price":"180","priceCurrency":"UAH","url":"https://onegentleman6.github.io/kinopronas/"}]}]}</script>
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#1b130c">
-<meta property="og:title" content="Пісня-мультик у подарунок — Кіно про нас">
+<meta property="og:title" content="Пісня-мультик на замовлення у подарунок — Кіно про нас"><meta property="og:url" content="https://onegentleman6.github.io/kinopronas/">
 <meta property="og:description" content="Героїв малюємо з ваших фото, а пісню пишемо саме про них. 799 грн, готово за добу.">
-<meta property="og:image" content="https://onegentleman6.github.io/kinopronas/v/love.jpg">
+<meta property="og:image" content="https://onegentleman6.github.io/kinopronas/v/og_oksana.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Кіно про нас"><meta property="og:locale" content="uk_UA"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -59,7 +63,7 @@
   .step span { color:var(--soft); font-size:16px; }
   .ex { display:grid; grid-template-columns:repeat(4, 1fr); gap:10px; }
   .ex button { border:0; padding:0; background:none; cursor:pointer; text-align:center; font:600 13px Onest, sans-serif; color:var(--soft); }
-  .ex img { width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:14px; display:block; margin-bottom:6px; border:3px solid transparent; }
+  .ex img { width:100%; height:auto; aspect-ratio:4/5; object-fit:cover; border-radius:14px; display:block; margin-bottom:6px; border:3px solid transparent; }
   .ex button.on img { border-color:var(--gold2); }
   .ex button.on { color:var(--ink); }
   .cmp { display:grid; gap:12px; }
@@ -119,8 +123,6 @@
 
   /* (12.10 v3) сяйво за відео, «зерно» плівки, блиск кнопки, плавна поява, шторка «фото → герой», значки довіри */
   .hero { position:relative; overflow:hidden; }
-  .hero::before { content:''; position:absolute; inset:0; pointer-events:none; opacity:.07; mix-blend-mode:overlay;
-    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
   .hero .wrap { position:relative; }
   .glow { position:relative; }
   .glow::before { content:''; position:absolute; inset:-30px -10px; border-radius:40px; background:radial-gradient(closest-side, rgba(255,200,90,.38), rgba(255,200,90,0)); filter:blur(18px); animation:pulse 5s ease-in-out infinite; }
@@ -140,9 +142,9 @@
   .ba .tag { position:absolute; bottom:12px; font:800 14px Onest, sans-serif; color:#fff; background:rgba(20,14,8,.7); padding:6px 12px; border-radius:20px; }
   .ba .tag.l { left:12px; } .ba .tag.r { right:12px; background:linear-gradient(180deg, var(--gold), var(--gold2)); color:#2a1a05; }
   .baNote { font-size:13px; color:var(--soft); text-align:center; margin:8px 0 0; }
-  .part { display:flex; align-items:center; gap:10px; margin:26px 0 2px; font:800 13px Onest, sans-serif; letter-spacing:1.2px; text-transform:uppercase; color:var(--goldInk); }
+  .part { display:flex; align-items:center; gap:10px; margin:26px 0 2px; font:800 13px Onest, sans-serif; letter-spacing:1.2px; text-transform:uppercase; color:#8a5c00; }
   .part::after { content:''; flex:1; height:1px; background:var(--line); }
-  .priv { font-size:14px; color:var(--ok); font-weight:700; margin:8px 2px 0; }
+  .priv { font-size:14px; color:#23703b; font-weight:700; margin:8px 2px 0; }
   @media (prefers-reduced-motion: reduce) { .pill::after, .glow::before { animation:none; } .reveal { opacity:1; transform:none; } }
   .occHero { display:flex; gap:8px; overflow-x:auto; margin:0 -16px 16px; padding:2px 16px 6px; scrollbar-width:none; -webkit-overflow-scrolling:touch; }
   .occHero::-webkit-scrollbar { display:none; }
@@ -158,13 +160,13 @@
 </style></head><body>
 
 <header class="hero"><div class="wrap">
-  <div class="brand"><img src="icon-512.png" alt=""><span>Кіно про нас</span></div>
+  <div class="brand"><img src="logo-96.png" alt="Логотип студії" width="38" height="38"><span>Кіно про нас</span></div>
   <div class="prodSw" id="prodSw"><button type="button" data-t="song">🎵 Пісня<b>від 180 грн</b></button><button type="button" data-t="film">🎬 Пісня-мультик<b>799 грн</b></button></div>
   <div class="plate"><h1 id="h">Пісня-мультик у подарунок</h1></div>
   <p class="sub" id="sub">Героїв малюємо <b>з ваших фото</b> — це ваші справжні рідні, а пісню пишемо <b>саме про них</b>, за вашою розповіддю.</p>
   <div class="occHero" id="occHero"><button type="button" data-p="all">🎬 Усі приводи</button><button type="button" data-p="bday">🎂 День народження</button><button type="button" data-p="love">❤️ Коханій людині</button><button type="button" data-p="mil">💙💛 Захиснику</button></div>
   <div class="glow"><div class="video" id="vbox">
-    <video id="v" autoplay muted loop playsinline preload="metadata"></video>
+    <video id="v" poster="v/all.jpg" autoplay muted loop playsinline preload="metadata"></video>
     <button class="snd" id="snd" type="button">🔊 Увімкнути звук</button>
   </div></div>
   <p class="note" id="note">Приклад: герої — вигадана родина студії</p>
@@ -179,8 +181,8 @@
   <section class="reveal" id="baSec">
     <h2>Ваше фото → <em>герой мультика</em></h2>
     <div class="ba" id="ba">
-      <img src="v/hero_oksana.jpg" alt="Героїня мультика">
-      <img class="top" src="v/photo_oksana.jpg" alt="Фото">
+      <img src="v/hero_oksana.jpg" alt="Та сама героїня у стилі мультфільму" width="480" height="540" loading="lazy">
+      <img class="top" src="v/photo_oksana.jpg" alt="Фото вигаданої героїні студії" width="480" height="540" loading="lazy">
       <div class="bar"></div><div class="knob">⇆</div>
       <span class="tag l">Фото</span><span class="tag r">Герой мультика</span>
     </div>
@@ -208,9 +210,9 @@
   <section class="reveal" id="exSec">
     <h2>Приклади</h2>
     <div class="ex" id="ex">
-      <button type="button" data-p="bday"><img src="v/bday.jpg" alt="">День народження</button>
-      <button type="button" data-p="love"><img src="v/love.jpg" alt="">Кохання</button>
-      <button type="button" data-p="mil"><img src="v/mil.jpg" alt="">Захиснику</button>
+      <button type="button" data-p="bday"><img src="v/sm_bday.jpg" alt="Кадр пісні-мультика на день народження" width="288" height="360" loading="lazy">День народження</button>
+      <button type="button" data-p="love"><img src="v/sm_love.jpg" alt="Кадр пісні-мультика для коханої людини" width="288" height="360" loading="lazy">Кохання</button>
+      <button type="button" data-p="mil"><img src="v/sm_mil.jpg" alt="Кадр пісні-мультика для захисника" width="288" height="360" loading="lazy">Захиснику</button>
     </div>
   </section>
 
@@ -281,7 +283,7 @@
         <input type="text" id="name" autocomplete="given-name">
         <label class="q" for="phone">Ваш телефон (Viber)</label>
         <input type="tel" id="phone" inputmode="tel" placeholder="+380 __ ___ __ __" autocomplete="tel">
-        <input type="text" class="hp" id="hp" tabindex="-1" autocomplete="off">
+        <input type="text" class="hp" id="hp" tabindex="-1" aria-hidden="true" autocomplete="off">
 
         <p class="err" id="err"></p>
         <button class="pill" type="submit" id="send" style="margin-top:20px">Надіслати анкету</button>
